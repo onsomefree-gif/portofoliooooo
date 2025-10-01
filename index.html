@@ -30,7 +30,7 @@
         <h2 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="900">I'm a  Developer</h2>
         <p data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1000">Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit quas ducimus recusandae architecto at iste quisquam rerum reiciendis quo laudantium.</p>
         <div class="Buttons">
-          <button class="btn" data-aos="zoom-in-right" data-aos-duration="1000" data-aos-delay="1100">Hire me</button> 
+          <button id="hireMeBtn" class="btn" data-aos="zoom-in-right" data-aos-duration="1000" data-aos-delay="1100">Hire me</button> 
           <ul class="ul-icons">
             <li><a href="" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1200"><i class='bx bxl-github'></i></a></li>
             <li><a href="" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1300"><i class='bx bxl-twitter'></i></a></li>
@@ -67,6 +67,10 @@
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
     AOS.init();
+    document.getElementById('hireMeBtn').addEventListener('click', function() {
+    alert('Tombol Hire Me diklik!');
+    // Kamu bisa ganti alert dengan aksi lain sesuai kebutuhan
+  });
   </script>
 </body>
 </html>
